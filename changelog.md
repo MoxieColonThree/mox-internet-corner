@@ -6,6 +6,12 @@ layout: base.html
 ## site changelog
 ### watch this site so you can see new stuff. dates are in MM/DD/YYYY. no im not american but i dont care
 
+### 12/23/2026
+#### - fully removed the sidebar
+#### - new favicon! who knew my pfp just downscaled to 32px could work this well
+#### - added miku to collections!
+#### - and other small changes...
+
 ### 12/16/2026
 #### successfully didnt do shit for three months
 #### but now its finally

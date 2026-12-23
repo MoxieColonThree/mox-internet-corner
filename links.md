@@ -5,7 +5,7 @@ layout: base.html
 
 ## links & friends
 ### personal links
-[github page](https://github.com/MoxThePossum)
+[github page](https://github.com/MoxieColonThree)
 
 look at my shitty code or some shiiiiiit
 

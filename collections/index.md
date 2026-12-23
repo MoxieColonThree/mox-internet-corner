@@ -3,9 +3,8 @@ title: mox' content collections
 layout: collections.html
 ---
 
-it's currently partly empty, check out these sick ass category names in the meantime
-
 ## stuff to check out
+[miku](https://github.com/MoxieColonThree/miku) - silly linux program that lets miku jumpscare you (and spikes your gpu for free!!)
 
 
 ## stuff to read or look at

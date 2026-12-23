@@ -9,7 +9,7 @@ layout: collections.html
 
 ---
 
-## @MoxThePossum
+## @MoxieColonThree
 ### [Transgender](https://en.pronouns.page/terminology?filter=transgender), [Aroace](https://en.pronouns.page/terminology?filter=aroace)
 
 ### Names
