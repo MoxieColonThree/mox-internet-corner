@@ -6,6 +6,11 @@ layout: base.html
 ## site changelog
 ### watch this site so you can see new stuff. dates are in MM/DD/YYYY. no im not american but i dont care
 
+### 12/24/2026
+#### - added a footer! (tbf its mainly just so the font doesnt go uncredited lmao mightve broken some license terms with that)
+#### - speaking of: new font! jetbrains mono has been dropped in favor of martian mono.
+#### - and some small sitewide fixes, mainly for styling! for example, the navbar items' font size is now bigger on desktop and smaller on mobile.
+
 ### 12/23/2026
 #### - fully removed the sidebar
 #### - new favicon! who knew my pfp just downscaled to 32px could work this well

@@ -4,7 +4,7 @@ background-color: black;
 color: white;
 margin-left: 10vw;
 margin-right: 10vw;
-font-family: JBMono, monospace;
+font-family: MtnMono, monospace;
 font-display: fallback;
 }
 /* White links */
@@ -28,6 +28,7 @@ img {
     max-width: 100%;
     height: auto;
 }
+
 /* Container size changes for mobile */
 @media only screen and (orientation: portrait) {
     body {
@@ -37,13 +38,13 @@ img {
     }
 }
 
-/* JetBrains Mono font declaration */
+/* Martian Mono font declaration */
 @font-face {
-    font-family: JBMono;
-    src: url(/assets/mono.ttf);
+    font-family: MtnMono;
+    src: url(/assets/mmono.ttf);
 }
 @font-face {
-    font-family: JBMono;
-    src: url(/assets/monob.ttf);
+    font-family: MtnMono;
+    src: url(/assets/mmonob.ttf);
     font-weight: bold;
 }
