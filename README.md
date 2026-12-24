@@ -1,9 +1,9 @@
 # mox' internet corner
-Personal site created with the Static Site Generator **11ty**.
-Uses the **JetBrains Mono** font.
+personal site created with the static site generator **11ty**.
+uses the **Martian Mono** font.
 
-[Legacy site v3](https://github.com/MoxThePossum/mox-internet-corner/tree/site-v3) is fully 11ty-based, like the current site version.
+[legacy site v3](https://github.com/MoxThePossum/mox-internet-corner/tree/site-v3) is fully 11ty-based, like the current site version.
 
-[Legacy site v2](https://github.com/MoxThePossum/mox-internet-corner/tree/site-v2) has a Windows 7-inspired design thanks to **7.css** as well as a blog view generated with 11ty. (Non-functional on Nekoweb due to missing files)
+[legacy site v2](https://github.com/MoxThePossum/mox-internet-corner/tree/site-v2) has a windows 7 design thanks to **7.css** as well as a blog view generated with 11ty.
 
-[Legacy site v1](https://github.com/MoxThePossum/mox-internet-corner/tree/site-v1) uses a custom-coded Mario Kart Wii style and layout.
+[legacy site v1](https://github.com/MoxThePossum/mox-internet-corner/tree/site-v1) uses a fully hand-coded mario kart wii-like style and layout.
