@@ -3,7 +3,6 @@ title: about
 layout: base.html
 ---
 
-# about me
 ## soo who are you, anyway?
 i'm mox, and i make stuff i sometimes have no idea how to make just for the sake of it. this includes messing around with the hardware i have available, shitty coding projects (such as this site!), definitely making videos for a totally not inactive youtube channel and localizing games for some reason??? (look its fun okay i dont know how) the main ones being super mario bros. remastered and antivirus survivors 2003 professional for now.
 

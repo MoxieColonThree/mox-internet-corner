@@ -6,6 +6,8 @@ layout: collections.html
 ## stuff to check out
 [miku](https://github.com/MoxieColonThree/miku) - silly linux program that lets miku jumpscare you (and spikes your gpu for free!!)
 
+[music playlist](https://music.youtube.com/playlist?list=PLbOaIse3Ym8o) - if youre interested in seeing what kinda stuff i listen to lmao
+
 
 ## stuff to read or look at
 

@@ -3,8 +3,7 @@ title: links & friends
 layout: base.html
 ---
 
-## links & friends
-### personal links
+## personal links
 [github page](https://github.com/MoxieColonThree)
 
 look at my shitty code or some shiiiiiit
@@ -13,7 +12,7 @@ look at my shitty code or some shiiiiiit
 
 half abandoned but maybe theres still some stuff worth watching
 
-### pawsome sites
+## pawsome sites
 [nekoweb](https://nekoweb.org/)
 
 static site hosting that doesnt suck and has cats
