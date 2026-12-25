@@ -6,7 +6,12 @@ layout: base.html
 ## site changelog
 ### watch this site so you can see new stuff. dates are in MM/DD/YYYY. no im not american but i dont care
 
-### v1.4.3 (12/25/2026)
+### v1.4.4 (12/25/2026)
+\- added [tech graveyard](/collections/pages/graveyard) to content collections!
+
+\- adjusted text line height
+
+### v1.4.3
 \- retroactively applied versioning because treating this shit like a software product sounds fun and silly idk
 
 \- added my music playlist to content collections

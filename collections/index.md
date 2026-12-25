@@ -10,7 +10,7 @@ layout: collections.html
 
 
 ## stuff to read or look at
-
+[tech graveyard](pages/graveyard) - i broke sooooo much shit youd never believe it
 
 ## ...and everything else
 [pronouns page](pages/pronouns) - its like pronouns.page except self hosted and less functional!!!
