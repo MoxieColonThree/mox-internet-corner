@@ -39,10 +39,10 @@ img {
 /* SF Mono font declaration */
 @font-face {
     font-family: SFMono;
-    src: url(/assets/mono.otf);
+    src: url(https://moxthepossum.nekoweb.org/legacy/v3/assets/mono.otf);
 }
 @font-face {
     font-family: SFMono;
-    src: url(/assets/monob.otf);
+    src: url(https://moxthepossum.nekoweb.org/legacy/v3/assets/monob.otf);
     font-weight: bold;
 }

@@ -5,44 +5,38 @@ layout: links.njk
 
 # Links
 ## My Links
-[YouTube channel](https://youtube.com/@TheOliveOli38)
+Please refer to the [current site](/links) for updated links.
+
+[YouTube channel](#)
 - Check out my videos on Mario Kart and Mario platformers!
 
-[GitHub page](https://github.com/MoxxThePossum)
+[GitHub page](#)
 - Check out my projects and this site's source code!
 
 ## Cool sites!
-[Nekoweb](https://nekoweb.org/)
+[Nekoweb](#)
 - Static site hosting, for humans and cats alike!
 
-[[jimwelsh]](https://jimwelsh.net)
+[[jimwelsh]](#)
 - ralsified
 
-[Library of Gurkistan's website](https://libraryofgurkistan.nekoweb.org/)
+[Library of Gurkistan's website](#)
 - Visit my good (internet) friend's webpage!
 
-[Ethxn's website](https://ethxn.xyz/)
+[Ethxn's website](#)
 - Beautiful Windows XP styled site!
 
-[Spark-Web](https://darkosparko.nekoweb.org/)
+[Spark-Web](#)
 - Another really cool site. So good-looking, yet so functional!
 
-[jb's site](https://jbc.lol/)
+[jb's site](#)
 - Made with Astro & Bun, owner of SSGRing!
 
-[Tofutush (The Iron Ragdoll)](https://tofutush.github.io/The-Iron-Ragdoll)
+[Tofutush (The Iron Ragdoll)](#)
 - Stories set around various characters in a big universe. Don't forget to check out the art, too!
 
-[Neal.Fun!](https://neal.fun/)
+[Neal.Fun!](#)
 - Play some cool webgames!
 
 # Webrings
-## [Bolognese Webring](https://daisy.nekoweb.org/webring)
-[Previous site](https://spagwhetti.github.io/redirect.html?to=prev&name=TheOliveOli)
-[Random site](https://spagwhetti.github.io/redirect.html?to=random&name=TheOliveOli)
-[Next site](https://spagwhetti.github.io/redirect.html?to=next&name=TheOliveOli)
-
-## [SSGRing](https://jbcarreon123.nekoweb.org/webrings/ssgring/)
-[Previous site](https://jbcarreon123.nekoweb.org/webrings/ssgring/redirect?slug=theoliveoli&way=prev)
-[Random site](https://jbcarreon123.nekoweb.org/webrings/ssgring/redirect?way=rand)
-[Next site](https://jbcarreon123.nekoweb.org/webrings/ssgring/redirect?slug=theoliveoli&way=next)
+Please refer to the [current site](/links) for updated webring links.
