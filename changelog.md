@@ -6,6 +6,23 @@ layout: base.html
 ## site changelog
 ### watch this site so you can see new stuff. dates are in MM/DD/YYYY. no im not american but i dont care
 
+### v1.4.5 (12/26/2026)
+\- consolidated desktop and mobile navbar into one parent container
+
+\- removed apartment webring assets (they were unused)
+
+\- image compression! i basically made the few images i did have smaller, reducing the asset folder's size from 4mb down to 1.3mb
+
+\- images are now displayed on the center of the page
+
+\- various other small styling fixes
+
+\- [site 1 (v1.0.2)] reenabled the background animation
+
+\- [site 2 (v1.2.2)] removed unused assets, links and all webrings
+
+\- [site 3 (v1.3.21)] removed links and webrings
+
 ### v1.4.4 (12/25/2026)
 \- added [tech graveyard](/collections/pages/graveyard) to content collections!
 
@@ -188,7 +205,7 @@ layout: base.html
 
 \- Changed blog post titles to use h1's instead of h2's
 
-\- New blog post added: [Internet Corner v3](/archive/posts/internet\-corner\-v3/)
+\- New blog post added: [Internet Corner v3](/archive/posts/internet-corner-v3/)
 
 ### v1.3.0 (3/15/2025)
 #### Started building new v3 site, using 11ty.
@@ -202,7 +219,7 @@ layout: base.html
 
 &nbsp;&nbsp;&nbsp;&nbsp; \- Created changelog.
 
-\- Moved legacy sites to branches 'site\-v1' and 'site\-v2' on GitHub.
+\- Moved legacy sites to branches 'site-v1' and 'site-v2' on GitHub.
 
 ### v1.2.0 (3/14/2025)
 \- Moved Blog Thing to 11ty.

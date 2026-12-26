@@ -1,8 +1,4 @@
 /* Desktop navbar styling */
-.navigation {
-    display: block;
-}
-
 .navcontainer {
     display: flex;
     justify-content: center;
@@ -14,15 +10,15 @@
     font-size: large;
 }
 /* Hide mobile navbar on desktop */
-.mobilesidebar {
+.navcontainer-mob {
     display: none;
 }
 /* Mobile navbar code */
 @media only screen and (orientation: portrait) {
-    .navigation {
+    .navcontainer {
         display: none;
     }
-    .navcontainer {
+    .navcontainer-mob {
         position: fixed;
         left: 0;
         margin: auto 0 0 0;
@@ -30,14 +26,13 @@
         width: 100%;
         background-color: #060606;
         border-top: 2px solid #2e2e2e;
+        display: flex;
+        justify-content: center;
     }
-    .navcontainer > a {
+    .navcontainer-mob > a {
         width: 15%;
         margin: 0.6rem 0.7rem 0.6rem;
         font-size: small;
-    }
-    .mobilesidebar {
-        display: flex;
-        justify-content: center;
+        text-align: center;
     }
 }

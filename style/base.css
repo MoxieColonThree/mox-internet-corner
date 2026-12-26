@@ -26,8 +26,10 @@ hr {
 }
 /* Image container overflow fix */
 img {
+    display: block;
     max-width: 100%;
     height: auto;
+    margin: auto;
 }
 
 /* Container size changes for mobile */

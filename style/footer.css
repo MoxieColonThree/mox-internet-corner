@@ -1,5 +1,11 @@
 /* footer styling */
 footer {
     text-align: center;
-    font-size: small; 
+    font-size: small;
+}
+/* footer margin on mobile to remove dead space */
+@media only screen and (orientation: portrait) {
+    footer {
+        margin-bottom: -35px;
+    }
 }
