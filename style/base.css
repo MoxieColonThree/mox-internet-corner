@@ -13,11 +13,13 @@ a {
     text-decoration: none;
     font-weight: bold;
     color: white;
+    transition: .2s linear;
 }
 /* Link hover glow effect */
 a:hover {
     text-shadow: 0px 0px 2px #8545c4, 0px 0px 5px #8e54c8, 0px 0px 10px #8c69b0;
 }
+
 /* Seperator element color */
 hr {
     color: #2e2e2e;

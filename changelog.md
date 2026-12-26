@@ -6,7 +6,18 @@ layout: base.html
 ## site changelog
 ### watch this site so you can see new stuff. dates are in MM/DD/YYYY. no im not american but i dont care
 
-### v1.4.5 (12/26/2026)
+### v1.4.6 (12/26/2026)
+\- added a guide that lets you go back or return to the homepage when hovering over the site title
+
+\- added fade animations to links when hovering over them
+
+\- consolidated desktop and mobile header elements
+
+\- increased text size of desktop/landscape navbar
+
+\- removed home from the desktop/landscape navbar
+
+### v1.4.5
 \- consolidated desktop and mobile navbar into one parent container
 
 \- removed apartment webring assets (they were unused)

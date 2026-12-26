@@ -7,7 +7,7 @@
 .navcontainer > a {
     margin-bottom: 0.5rem;
     text-align: center;
-    font-size: large;
+    font-size: 22px;
 }
 /* Hide mobile navbar on desktop */
 .navcontainer-mob {

@@ -8,6 +8,8 @@ layout: base.html
 
 ---
 
+**here's a tip:** for desktop and landscape orientation, hover over or tap the title to open up the navigation guide! it lets you go back one page or straight to the home page
+
 ## uhhh who are you?
 go check my **[about page](about/)** to find out!
 
