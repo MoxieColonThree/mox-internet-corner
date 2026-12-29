@@ -6,6 +6,9 @@ layout: base.html
 ## site changelog
 ### watch this site so you can see new stuff. dates are in MM/DD/YYYY. no im not american but i dont care
 
+### v1.4.7 (12/27/2026, unpublished)
+\- added fetches to content collections
+
 ### v1.4.6 (12/26/2026)
 \- added a guide that lets you go back or return to the homepage when hovering over the site title
 

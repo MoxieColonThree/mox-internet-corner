@@ -1,5 +1,5 @@
 ---
-title: mox' content collection
+title: mox' content collections
 layout: collections.html
 ---
 
