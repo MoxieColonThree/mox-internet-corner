@@ -12,6 +12,10 @@ layout: collections.html
 ## stuff to read or look at
 [tech graveyard](pages/graveyard) - i broke sooooo much shit youd never believe it
 
+[fetches](pages/fetch) - look at whats inside moxies devices
+
+[free games!](pages/fgames) - want some cool free games? this girl has you covered! this list only contains personal favorites and games ive actually played.
+
 ## ...and everything else
 [pronouns page](pages/pronouns) - its like pronouns.page except self hosted and less functional!!!
 

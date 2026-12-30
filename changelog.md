@@ -6,6 +6,11 @@ layout: base.html
 ## site changelog
 ### watch this site so you can see new stuff. dates are in MM/DD/YYYY. no im not american but i dont care
 
+### v1.4.8 (12/30/2026)
+\- added free games list to collections!
+
+\- added an actual link to fetches, whoops
+
 ### v1.4.7 (12/27/2026, unpublished)
 \- added fetches to content collections
 

@@ -1,5 +1,7 @@
 module.exports = async function(eleventyConfig) {
     eleventyConfig.addPassthroughCopy("assets/*");
+    eleventyConfig.addPassthroughCopy("assets/collections/*");
+    eleventyConfig.addPassthroughCopy("assets/collections/fgames/*");
     eleventyConfig.addPassthroughCopy("assets/blog/*");
     eleventyConfig.addPassthroughCopy("assets/blog/css/*");
     eleventyConfig.addPassthroughCopy("favicon.png");
